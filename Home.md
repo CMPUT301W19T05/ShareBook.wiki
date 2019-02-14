@@ -3,7 +3,7 @@
 * Zhizhou Lu
 
 ### Project Part 2 Deliverables
-* [Use Case Specifications]
+* [Use Case Specifications](https://github.com/CMPUT301W19T05/Project/wiki/User-Story)
 * [User Interface Mockup]
 * [Project Timeline / Release Plan]
 * [Glossary]
