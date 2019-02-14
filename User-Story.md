@@ -71,7 +71,7 @@
 | --- | --- |
 | User Story | US 01.05.01 |
 | Description | As an owner, I want to view a list of all my books, filtered by status. |
-| Rationale | | As an owner, I want to view a list of all my books, filtered by status. |
+| Rationale | |
 
 
 | <h4 id="1.6.1">Type</h4> | Description |
