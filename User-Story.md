@@ -263,36 +263,3 @@
 | Description | | |
 | Rationale | | |
 
-## WOW - User and Book ratings
-
-| <h4 id="10.1.1">Type</h4> | Description |
-| --- | --- |
-| User Story | US 10.01.01 |
-| Description | | |
-| Rationale | | |
-
-| <h4 id="10.2.1">Type</h4> | Description |
-| --- | --- |
-| User Story | US 10.02.01 |
-| Description | | |
-| Rationale | | |
-
-| <h4 id="10.3.1">Type</h4> | Description |
-| --- | --- |
-| User Story | US 10.03.01 |
-| Description | | |
-| Rationale | | |
-
-| <h4 id="10.4.1">Type</h4> | Description |
-| --- | --- |
-| User Story | US 10.04.01 |
-| Description | | |
-| Rationale | | |
-
-| <h4 id="10.5.1">Type </h4>| Description |
-| --- | --- |
-| User Story ID | US 10.05.01 |
-| Description | | |
-| Rationale | | |
-
-## WOW - Use cases
