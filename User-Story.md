@@ -85,7 +85,7 @@
 | --- | --- |
 | User Story | US 01.07.01 |
 | Description | As an owner, I want to delete a book in my books. |
-| Rationale | so that if I don't own a book or I don't want it for borrowing, the app won't show this book in my books any more. |
+| Rationale | so that if I don't own a book or I don't want it for borrowing, the app won't show this book in my books anymore. |
 
 
 ## User Profile
@@ -94,21 +94,21 @@
 | --- | --- |
 | User Story ID | US 02.01.01 |
 | Description | As an owner or borrower, I want a profile with a unique username and my contact information. |
-| Rationale | | |
+| Rationale | so that I can be recognized by everyone and everyone can contact me.|
 
 
 | <h4 id="2.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 02.02.01 |
 | Description | As an owner or borrower, I want to edit the contact information in my profile. |
-| Rationale | | |
+| Rationale | so that I can update my information in order to keep the contact with else. |
 
 
 | <h4 id="2.3.1">Type </h4>| Description |
 | --- | --- |
 | User Story | US 02.03.01 |
 | Description | As an owner or borrower, I want to retrieve and show the profile of a presented username. |
-| Rationale | | |
+| Rationale | so that I have a way to contact with the one who I want to contact with. |
 
 
 ## Searching
@@ -133,28 +133,28 @@
 | --- | --- |
 | User Story | US 04.01.01 |
 | Description | As a borrower, I want to request a book that is not currently accepted or borrowed. |
-| Rationale | | |
+| Rationale | As a borrower, I want to request a book that is not currently accepted or borrowed.|
 
 
 | <h4 id="4.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 04.02.01 |
 | Description | As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. |
-| Rationale | | |
+| Rationale | so that I can check the status for the book I requested and its’ owner. |
 
 
 | <h4 id="4.3.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 04.03.01 |
 | Description | As an owner, I want to be notified of a request. |
-| Rationale | | |
+| Rationale | so that I can get the request timely. |
 
 
 | <h4 id="4.4.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 04.04.01 |
 | Description | As an owner, I want to view all the requests on one of my books. |
-| Rationale | | |
+| Rationale | so that I can view all the requests and make the rest decision. |
 
 
 ## Accepting
