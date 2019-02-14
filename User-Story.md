@@ -1,4 +1,4 @@
-## User stories detailing rationale below.
+## User stories detailing the rationale below.
 
 ### Books
 [US 01.01.01](#1.1.1) <br/>
@@ -117,14 +117,14 @@
 | --- | --- |
 | User Story | US 03.01.01 |
 | Description | As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. |
-| Rationale | | |
+| Rationale | so that I can find the book I want even though I don't know its name. |
 
 
 | <h4 id="3.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 03.02.01 |
 | Description | As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. |
-| Rationale | | |
+| Rationale | so that I can know about the books and make sure it's what I want and can be borrowed. |
 
 
 ## Requesting
@@ -163,28 +163,28 @@
 | --- | --- |
 | User Story | US 05.01.01 |
 | Description | As an owner, I want to accept a request on one of my books. (Any other requests are declined.) |
-| Rationale | | |
+| Rationale | Rationale | so that I will not decline other requests by hand one by one. |
 
 
 | <h4 id="5.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 05.02.01 |
 | Description | As an owner, I want to decline a request on one of my books. |
-| Rationale | | |
+| Rationale | so that I can choose the borrower I want to lend and keep the request list clear to read. |
 
 
 | <h4 id="5.3.1">Type </h4>| Description |
 | --- | --- |
 | User Story | US 05.03.01 |
 | Description | As a borrower, I want to be notified of an accepted request. |
-| Rationale | | |
+| Rationale | so that I can get the book as soon as possible. |
 
 
 | <h4 id="5.4.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 05.04.01 |
 | Description | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. |
-| Rationale | | |
+| Rationale | so that I can make the plan to receive and return the book. |
 
 
 ## Borrowing
@@ -200,7 +200,7 @@
 | --- | --- |
 | User Story | US 06.02.01 |
 | Description | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. |
-| Rationale | | |
+| Rationale |  |
 
 | <h4 id="6.3.1">Type</h4> | Description |
 | --- | --- |
