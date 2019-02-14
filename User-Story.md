@@ -46,31 +46,31 @@
 | <h4 id="1.1.1">Type </h4> | Description |
 | --- | --- |
 | User Story | US 01.01.01 |
-| Description | | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). |
+| Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). |
 | Rationale | | |
 
 | <h4 id="1.2.1">Type</h4>| Description |
 | --- | --- |
 | User Story | US 01.02.01 |
-| Description | | As an owner, I want the book description by scanning it off the book (at least the ISBN). |
+| Description | As an owner, I want the book description by scanning it off the book (at least the ISBN). |
 | Rationale | | |
 
 | <h4 id="1.3.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.03.01 |
-| Description | | As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. |
+| Description | As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. |
 | Rationale | | |
 
 | <h4 id="1.4.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.04.01 |
-| Description | | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. |
+| Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. |
 | Rationale | | |
 
 | <h4 id="1.5.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.05.01 |
-| Description | | As an owner, I want to view a list of all my books, filtered by status. |
+| Description | As an owner, I want to view a list of all my books, filtered by status. |
 | Rationale | | As an owner, I want to view a list of all my books, filtered by status. |
 
 
