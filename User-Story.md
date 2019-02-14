@@ -231,21 +231,21 @@
 | --- | --- |
 | User Story | US 08.01.01 |
 | Description | As an owner, I want to optionally attach a photograph to a book of mine. |
-| Rationale | | |
+| Rationale | so that other borrower can make sure the book is that they want |
 
 
 | <h4 id="8.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 08.02.01 |
 | Description | As an owner, I want to delete any attached photograph for a book of mine. |
-| Rationale | | |
+| Rationale | so that the owner can undo if a wrong photo is uploaded |
 
 
 | <h4 id="8.3.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 08.03.01|
 | Description | As an owner or borrower, I want to view any attached photograph for a book. |
-| Rationale | | |
+| Rationale | so that the borrower can make sure the book is what they want |
 
 
 ## Location
@@ -254,12 +254,12 @@
 | --- | --- |
 | User Story | US 09.01.01 |
 | Description | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. |
-| Rationale | | |
+| Rationale | so that the owner can decide if reasonable to accept the request |
 
 
 | <h4 id="9.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 09.02.01 |
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. |
-| Rationale | | |
+| Rationale | so that the borroewer knows when to pick up the book |
 
