@@ -47,45 +47,45 @@
 | --- | --- |
 | User Story | US 01.01.01 |
 | Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). |
-| Rationale | | |
+| Rationale | so that I can have a clear view of my chosen book with distinct description. |
 
 | <h4 id="1.2.1">Type</h4>| Description |
 | --- | --- |
 | User Story | US 01.02.01 |
 | Description | As an owner, I want the book description by scanning it off the book (at least the ISBN). |
-| Rationale | | |
+| Rationale | so that I can get the information of a book without entering or typing words which wastes my time. |
 
 | <h4 id="1.3.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.03.01 |
 | Description | As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. |
-| Rationale | | |
+| Rationale | so that I can know if I could know of a book is available. |
 
 | <h4 id="1.4.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.04.01 |
 | Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. |
-| Rationale | | |
+| Rationale | so that I can keep track of my books. |
 
 | <h4 id="1.5.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.05.01 |
 | Description | As an owner, I want to view a list of all my books, filtered by status. |
-| Rationale | |
+| Rationale | so that I can select books by their status and make my next action. |
 
 
 | <h4 id="1.6.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.06.01 |
 | Description | As an owner, I want to view and edit a book description in my books. |
-| Rationale | | |
+| Rationale | so that I can see and update the description. |
 
 
 | <h4 id="1.7.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 01.07.01 |
 | Description | As an owner, I want to delete a book in my books. |
-| Rationale | | |
+| Rationale | so that if I don't own a book or I don't want it for borrowing, the app won't show this book in my books any more. |
 
 
 ## User Profile
