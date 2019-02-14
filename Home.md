@@ -2,6 +2,7 @@
 ### Team Members:
 * Zhizhou Lu
 * Liuchengsai Xiao
+* Weilun Huang
 
 ### Project Part 2 Deliverables
 * [Use Case Specifications](https://github.com/CMPUT301W19T05/Project/wiki/User-Story)
