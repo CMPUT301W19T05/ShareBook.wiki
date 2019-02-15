@@ -101,7 +101,7 @@
 | --- | --- |
 | User Story | US 04.01.01 |
 | Description | As a borrower, I want to request a book that is not currently accepted or borrowed. |
-| Rationale | As a borrower, I want to request a book that is not currently accepted or borrowed.|
+| Rationale | so that I can avoid make a request to an illegal book.|
 
 
 | <h4 id="4.2.1">Type</h4> | Description |
@@ -161,20 +161,20 @@
 | --- | --- |
 | User Story | US 06.01.01 |
 | Description | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. |
-| Rationale | | |
+| Rationale | So that I can avoid entering informations about the book by hand or entering wrong information. |
 
 
 | <h4 id="6.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 06.02.01 |
 | Description | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. |
-| Rationale |  |
+| Rationale | So that I can avoid receiving a wrong book or changing the status by mistake. |
 
 | <h4 id="6.3.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 06.03.01 |
 | Description | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  |
-| Rationale | | |
+| Rationale | So that I can keep track of the books borrowed by me. |
 
 
 ## <a id="Returning"></a>Returning
@@ -183,14 +183,14 @@
 | --- | --- |
 | User Story | US 07.01.01 |
 | Description | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
-| Rationale | | |
+| Rationale | So that I can avoid changing the status by mistake and make sure the book is available. |
 
 
 | <h4 id="7.2.1">Type</h4> | Description |
 | --- | --- |
 | User Story | US 07.02.01 |
 | Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
-| Rationale | | |
+| Rationale | So that I can avoid returning a wrong book or changing the status by mistake. |
 
 
 ## <a id="Photographs"></a>Photographs
@@ -230,4 +230,3 @@
 | User Story | US 09.02.01 |
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. |
 | Rationale | so that the borrower knows when to pick up the book. |
-
