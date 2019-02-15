@@ -131,7 +131,7 @@
 | --- | --- |
 | User Story | US 05.01.01 |
 | Description | As an owner, I want to accept a request on one of my books. (Any other requests are declined.) |
-| Rationale | Rationale | so that I will not decline other requests by hand one by one. |
+| Rationale | so that I will not decline other requests by hand one by one. |
 
 
 | <h4 id="5.2.1">Type</h4> | Description |
