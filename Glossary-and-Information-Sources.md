@@ -9,6 +9,7 @@
 | `Description` | the statement which describing the book, at least containing: title, author, and ISBN. |
 | `Username` | the name of the user, which is unique and decided when user sign up. |
 | `User Profile` | the page demonstrating the basic information of a user(Username), including contact information. |
+| `Scan` | the action to get the ISBN of the book get the information. |
 
 
 Copyright © 2019 Zhizhou Lu, Ruoqi Yang, Shanzhi Gu, Weilun Huang, Liuchengsai Xiao, Wenhao Shi    
