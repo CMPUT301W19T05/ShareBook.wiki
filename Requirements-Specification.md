@@ -1,14 +1,13 @@
-## User stories detailing the rationale below.
 
-[Books](#Books) <br>
-[User profile](#User_profile) <br>
-[Searching](#Searching) <br>
-[Requesting](#Requesting) <br>
-[Accepting](#Accepting) <br>
-[Borrowing](#Borrowing) <br>
-[Returning](#Returning) <br>
-[Photographs](#Photographs) <br>
-[Location](#Location) <br>
+[**Books**](#Books) <br>
+[**User profile**](#User_profile) <br>
+[**Searching**](#Searching) <br>
+[**Requesting**](#Requesting) <br>
+[**Accepting**](#Accepting) <br>
+[**Borrowing**](#Borrowing) <br>
+[**Returning**](#Returning) <br>
+[**Photographs**](#Photographs) <br>
+[**Location**](#Location) <br>
 
 ## <a id="Books"></a>Books
 
