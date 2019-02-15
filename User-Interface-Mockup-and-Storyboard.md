@@ -1,1 +1,7 @@
-.
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-1.png)
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-2.png)
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-3.png)
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-4.png)
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-5.png)
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-6.png)
+![](https://github.com/CMPUT301W19T05/ShareBook/blob/master/image/storyboard-7.png)
