@@ -60,7 +60,7 @@
 
 | <h4 id="2.1.1">Type</h4> | Description |
 | --- | --- |
-| User Story ID | US 02.01.01 |
+| User Story | US 02.01.01 |
 | Description | As an owner or borrower, I want a profile with a unique username and my contact information. |
 | Rationale | so that I can be recognized by everyone and everyone can contact me.|
 
