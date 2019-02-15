@@ -1,16 +1,16 @@
 ## User stories detailing the rationale below.
 
-### [Books](#books)
-### User profile
-### Searching
-### Requesting
-### Accepting
-### Borrowing
-### Returning
-### Photographs
-### Location
+#### [Books](#Books)
+#### [User profile](#User_profile)
+#### [Searching](#Searching)
+#### [Requesting](#Requesting)
+#### [Accepting](#Accepting)
+#### [Borrowing](#Borrowing)
+#### [Returning](#Returning)
+#### [Photographs](#Photographs)
+#### [Location](#Location)
 
-## <a id="books"></a>Books
+## <a id="Books"></a>Books
 
 | <h4 id="1.1.1">Type </h4> | Description |
 | --- | --- |
@@ -57,7 +57,7 @@
 | Rationale | so that if I don't own a book or I don't want it for borrowing, the app won't show this book in my books anymore. |
 
 
-## User Profile
+## <a id="User_profile"></a>User Profile
 
 | <h4 id="2.1.1">Type</h4> | Description |
 | --- | --- |
@@ -80,7 +80,7 @@
 | Rationale | so that I have a way to contact with the one who I want to contact with. |
 
 
-## Searching
+## <a id="Searching"></a>Searching
 
 | <h4 id="3.1.1">Type</h4> | Description |
 | --- | --- |
@@ -96,7 +96,7 @@
 | Rationale | so that I can know about the books and make sure it's what I want and can be borrowed. |
 
 
-## Requesting
+## <a id="Requesting"></a>Requesting
 
 | <h4 id="4.1.1">Type</h4> | Description |
 | --- | --- |
@@ -126,7 +126,7 @@
 | Rationale | so that I can view all the requests and make the rest decision. |
 
 
-## Accepting
+## <a id="Accepting"></a>Accepting
 
 | <h4 id="5.1.1">Type</h4> | Description |
 | --- | --- |
@@ -156,7 +156,7 @@
 | Rationale | so that I can make the plan to receive and return the book. |
 
 
-## Borrowing
+## <a id="Borrowing"></a>Borrowing
 
 | <h4 id="6.1.1">Type </h4>| Description |
 | --- | --- |
@@ -178,7 +178,7 @@
 | Rationale | | |
 
 
-## Returning
+## <a id="Returning"></a>Returning
 
 | <h4 id="7.1.1">Type</h4> | Description |
 | --- | --- |
@@ -194,7 +194,7 @@
 | Rationale | | |
 
 
-## Photographs
+## <a id="Photographs"></a>Photographs
 
 | <h4 id="8.1.1">Type</h4> | Description |
 | --- | --- |
@@ -217,7 +217,7 @@
 | Rationale | so that the borrower can make sure the book is what they want. |
 
 
-## Location
+## <a id="Location"></a>Location
 
 | <h4 id="9.1.1">Type</h4> | Description |
 | --- | --- |
