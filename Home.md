@@ -1,11 +1,11 @@
 # Welcome to the Project wiki!
 ### Team Members:
-* Zhizhou Lu
-* Liuchengsai Xiao
-* Weilun Huang
-* Ruoqi Yang
-* Shanzhi Gu
-* Wenhao Shi
+* [Zhizhou Lu](https://github.com/LZhizhou)
+* [Liuchengsai Xiao](https://github.com/smalhl)
+* [Weilun Huang](https://github.com/weilun2)
+* [Ruoqi Yang](https://github.com/Rachaely)
+* [Shanzhi Gu](https://github.com/ShanzhiGu)
+* [Wenhao Shi](https://github.com/sang-sang)
 
 ### Project Part 2 Deliverables
 * [Requirements Specification](https://github.com/CMPUT301W19T05/Project/wiki/User-Story)
