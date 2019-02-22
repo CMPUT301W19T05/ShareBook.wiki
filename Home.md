@@ -13,5 +13,7 @@
 * [Release Plan](https://github.com/CMPUT301W19T05/Project/wiki/Release-Plan)
 * [Glossary and Information Sources](https://github.com/CMPUT301W19T05/Project/wiki/Glossary-and-Information-Sources)
 ### Project Part 3 Deliverables
+* [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T05/Project/wiki/Object-Oriented-Analysis-and-Design)
+* [Unit Testing](https://github.com/CMPUT301W19T05/Project/wiki/Unit-Testing)
 ### Project Part 4 Deliverables
 ### Project Part 5 Deliverables
