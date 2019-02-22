@@ -19,7 +19,7 @@
 - US 07.02.01 - Story Points：10
 
 Total Story Points：95
-
+Estimate completion date: March 10, 2019
 
 ## Release in Part 5
 - US 01.06.01 - Story Points：1
@@ -36,3 +36,4 @@ Total Story Points：95
 - US 09.02.01 - Story Points：10
 
 Total Story Points：58
+Estimate completion date: April 1, 2019
