@@ -10,6 +10,16 @@
 | `Username` | the name of the user, which is unique and decided when user sign up. |
 | `User Profile` | the page demonstrating the basic information of a user(Username), including contact information. |
 | `Scan` | the action to get the ISBN of the book get the information. |
+| `Watch List` | the list to monitor when the book can be borrowed again. |
+| `Location` | the determination of the place that borrower can get the book.|
+| `Owner` | the user who own the book and lend the book to other. |
+| `Borrower` | the user who want to borrow the book. |
+| `Notification` | the notice when the request is sent, accepted or denied.|
+| `Search` | the tool to find out the available books, according to the key words or title. |
+| `ISBN` | the index record the information of the book. User can get to the description page after scan it. |
+
+
+
 
 
 Copyright © 2019 Zhizhou Lu, Ruoqi Yang, Shanzhi Gu, Weilun Huang, Liuchengsai Xiao, Wenhao Shi    
