@@ -8,6 +8,7 @@
 [**Returning**](#Returning) <br>
 [**Photographs**](#Photographs) <br>
 [**Location**](#Location) <br>
+[**Wow**](#Wow) <br>
 
 ## <a id="Books"></a>Books
 
@@ -230,3 +231,26 @@
 | User Story | US 09.02.01 |
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing. |
 | Rationale | so that the borrower knows when to pick up the book. |
+
+
+## <a id="Wow"></a>Wow
+
+| <h4 id="10.1.1">Type</h4> | Description |
+| --- | --- |
+| User Story | US 10.01.01 |
+| Description | As a borrower or owner, I want to send simple message to others within the app. |
+| Rationale | so that I can communicate with others for gathering more information quickly. |
+
+
+| <h4 id="10.1.2">Type</h4> | Description |
+| --- | --- |
+| User Story | US 10.01.02 |
+| Description | As a borrower or owner, I want to receive some question from others about my book within the app. |
+| Rationale | so that I can justify something about my book and answers question about borrowing books|
+
+
+| <h4 id="10.2.1">Type</h4> | Description |
+| --- | --- |
+| User Story | US 10.02.01 |
+| Description | As a borrower, I want a watch list for the book which is borrowed by another. |
+| Rationale | so that I can get notification when the book, which interests me, is available, and I can decide my next step|
