@@ -14,6 +14,6 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301W19T05/Project/wiki/Glossary-and-Information-Sources)
 ### Project Part 3 Deliverables
 * [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T05/Project/wiki/Object-Oriented-Analysis-and-Design)
-* [Unit Testing](https://github.com/CMPUT301W19T05/Project/wiki/Unit-Testing)
+* [Unit Testing](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src/test/java/ca/ualberta/cmput301w19t05/sharebook)
 ### Project Part 4 Deliverables
 ### Project Part 5 Deliverables
