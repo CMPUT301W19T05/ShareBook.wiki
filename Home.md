@@ -18,8 +18,8 @@
 ### Project Part 4 Deliverables
 * [Code Base of Prototype](https://github.com/CMPUT301W19T05/Project/wiki/Code-Base-Of-Prototype)
 * [Code Documentation](https://github.com/CMPUT301W19T05/Project/wiki/Code-Documents)
-* [Test Cases:](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src/test/java/ca/ualberta/cmput301w19t05/sharebook)
-* [Object-Oriented Design:](https://github.com/CMPUT301W19T05/Project/wiki/Object-Oriented-Analysis-and-Design)
+* [Test Cases](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src/test/java/ca/ualberta/cmput301w19t05/sharebook)
+* [Object-Oriented Design](https://github.com/CMPUT301W19T05/Project/wiki/Object-Oriented-Analysis-and-Design)
 * [Release Planning](https://github.com/CMPUT301W19T05/Project/wiki/Release-Plan)
 
 ### Project Part 5 Deliverables
