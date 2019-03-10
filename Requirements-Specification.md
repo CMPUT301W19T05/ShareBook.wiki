@@ -254,3 +254,9 @@
 | User Story | US 10.02.01 |
 | Description | As a borrower, I want a watch list for the book which is borrowed by another. |
 | Rationale | so that I can get notification when the book, which interests me, is available, and I can decide my next step|
+
+| <h4 id="10.3.1">Type</h4> | Description |
+| --- | --- |
+| User Story | US 10.02.01 |
+| Description | As a owner or borrower, I don't want any books that has not enough information (title/author) |
+| Rationale | so that I can wan't make any mistake by that|
