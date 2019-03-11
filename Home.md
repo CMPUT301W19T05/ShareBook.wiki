@@ -16,7 +16,7 @@
 * [Object-Oriented Analysis and Design](https://github.com/CMPUT301W19T05/Project/wiki/Object-Oriented-Analysis-and-Design)
 * [Unit Testing](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src/test/java/ca/ualberta/cmput301w19t05/sharebook)
 ### Project Part 4 Deliverables
-* [Code Base of Prototype](https://github.com/CMPUT301W19T05/Project/wiki/Code-Base-Of-Prototype)
+* [Code Base of Prototype](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code)
 * [Code Documentation](https://github.com/CMPUT301W19T05/Project/wiki/Code-Documents)
 * [Test Cases](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src/test/java/ca/ualberta/cmput301w19t05/sharebook)
 * [Object-Oriented Design](https://github.com/CMPUT301W19T05/Project/wiki/Object-Oriented-Analysis-and-Design)
