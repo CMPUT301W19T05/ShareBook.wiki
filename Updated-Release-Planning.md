@@ -1,14 +1,23 @@
 ## Done in Part 4:
 
 US 01.01.01 - Story Points：2
+
 US 01.03.01 - Story Points：8
+
 US 01.04.01 - Story Points：3
+
 US 01.05.01 - Story Points：1
+
 US 01.06.01 - Story Points：1
+
 US 01.07.01 - Story Points：1
+
 US 02.01.01 - Story Points：2
+
 US 02.02.01 - Story Points：1
+
 US 03.01.01 - Story Points：8
+
 US 03.02.01 - Story Points：4
 
 ## Release in Part 5
