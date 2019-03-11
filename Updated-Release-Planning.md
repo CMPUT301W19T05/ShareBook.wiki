@@ -22,24 +22,43 @@ US 03.02.01 - Story Points：4
 
 ## Release in Part 5
 US 01.02.01 - Story Points：10
+
 US 02.03.01 - Story Points：1
+
 US 04.03.01 - Story Points：7
+
 US 04.02.01 - Story Points：3
+
 US 04.01.01 - Story Points：5
+
 US 04.04.01 - Story Points：3
+
 US 05.01.01 - Story Points：7
+
 US 05.02.01 - Story Points：3
+
 US 05.03.01 - Story Points：7
+
 US 05.04.01 - Story Points：4
+
 US 06.01.01 - Story Points：10
+
 US 06.02.01 - Story Points：10
+
 US 06.03.01 - Story Points：3
+
 US 07.01.01 - Story Points：10
+
 US 07.02.01 - Story Points：10
+
 US 08.01.01 - Story Points：3
+
 US 08.02.01 - Story Points：3
+
 US 08.03.01 - Story Points：3
+
 US 09.01.01 - Story Points：10
+
 US 09.02.01 - Story Points：10
 
 Total Story Points：122
