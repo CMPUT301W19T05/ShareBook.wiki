@@ -20,6 +20,8 @@ US 03.01.01 - Story Points：8
 
 US 03.02.01 - Story Points：4
 
+Total Story Points：31
+
 ## Release in Part 5
 US 01.02.01 - Story Points：10
 
