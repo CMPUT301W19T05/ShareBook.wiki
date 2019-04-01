@@ -32,5 +32,4 @@
 * [Object-Oriented Design](https://raw.githubusercontent.com/CMPUT301W19T05/ShareBook/master/image/Part5UML.png)
 * [Release Planning](https://github.com/CMPUT301W19T05/Project/wiki/p5-Release-Planning)
 * [Reuse Statement](https://github.com/CMPUT301W19T05/Project/wiki/p5-Reuse-Statement)
-* [Promotional Video](https://youtu.be/0yNXA4eoLYU)
-
+* [Promotional Video](https://youtu.be/2yyLfpzSC54)
