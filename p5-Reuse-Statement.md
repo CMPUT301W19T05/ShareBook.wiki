@@ -1,0 +1,11 @@
+**Use Camera**
+from CameraKit
+reference: [https://camerakit.io/docs](https://camerakit.io/docs)
+
+**Barcode Detector**
+from Firebase ML Kit
+reference: [https://firebase.google.com/docs/ml-kit/android/read-barcodes](https://firebase.google.com/docs/ml-kit/android/read-barcodes)
+
+**Search ISBN for Book information**
+from Google Books APIs
+reference: [https://developers.google.com/books/docs/v1/reference/volumes/get](https://developers.google.com/books/docs/v1/reference/volumes/get)
