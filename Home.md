@@ -25,3 +25,12 @@
 * [Reuse Statement](https://github.com/CMPUT301W19T05/Project/wiki/Reuse-Statement)
 
 ### Project Part 5 Deliverables
+* [Code Base of Prototype](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code)
+* [Code Documentation](https://github.com/CMPUT301W19T05/ShareBook/tree/master/doc)
+* [Test Cases](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src/test/java/ca/ualberta/cmput301w19t05/sharebook)
+* [Requirements Specification](https://github.com/CMPUT301W19T05/ShareBook/wiki/p5/Requirements-Specification)
+* [Object-Oriented Design](https://github.com/CMPUT301W19T05/Project/wiki/p5/Object-Oriented-Analysis-and-Design)
+* [Release Planning](https://github.com/CMPUT301W19T05/Project/wiki/p5/Release-Planning)
+* [Reuse Statement](https://github.com/CMPUT301W19T05/Project/wiki/p5/Reuse-Statement)
+* [Promotional Video](https://github.com/CMPUT301W19T05/Project/wiki/Promotional-Video)
+
