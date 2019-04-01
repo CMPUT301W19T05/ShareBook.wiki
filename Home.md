@@ -29,7 +29,7 @@
 * [Code Documentation](https://github.com/CMPUT301W19T05/ShareBook/tree/master/doc)
 * [Test Cases](https://github.com/CMPUT301W19T05/ShareBook/tree/master/code/app/src)
 * [Requirements Specification](https://github.com/CMPUT301W19T05/ShareBook/wiki/p5-Requirements-Specification)
-* [Object-Oriented Design](https://github.com/CMPUT301W19T05/Project/wiki/p5-Object-Oriented-Analysis-and-Design)
+* [Object-Oriented Design](https://raw.githubusercontent.com/CMPUT301W19T05/ShareBook/master/image/Part5UML.png)
 * [Release Planning](https://github.com/CMPUT301W19T05/Project/wiki/p5-Release-Planning)
 * [Reuse Statement](https://github.com/CMPUT301W19T05/Project/wiki/p5-Reuse-Statement)
 * [Promotional Video](https://github.com/CMPUT301W19T05/Project/wiki/Promotional-Video)
